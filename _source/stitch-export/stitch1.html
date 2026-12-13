@@ -1,0 +1,1210 @@
+<!-- NOREL — Residential Renovation Studio -->
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOREL — Residential Renovation &amp; Remodeling Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory': '#F6F3ED',
+        'warm-white': '#EAE5DC',
+        'soft-greige': '#D5D0C7',
+        'natural-stone': '#BDB5A8',
+        'muted-taupe': '#9D9386',
+        'charcoal': '#30302D',
+        'primary': '#30302D',
+        'on-primary': '#F6F3ED',
+        'surface': '#F6F3ED',
+        'on-surface': '#30302D',
+        'surface-container': '#EAE5DC',
+        'on-surface-container': '#30302D',
+        'surface-muted': '#D5D0C7',
+        'on-surface-muted': '#30302D',
+        'on-surface-variant': '#5F5E5B',
+        'outline': '#BDB5A8',
+        'outline-variant': '#D5D0C7',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '96px',
+        'section-mobile': '64px',
+        'page-margin': '48px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-0.02em', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '60px', letterSpacing: '-0.02em', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '-0.005em', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.08em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.14em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'image-hover': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* Restrained scroll-triggered reveal */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 550ms cubic-bezier(0.2, 0, 0, 1), transform 550ms cubic-bezier(0.2, 0, 0, 1);
+    }
+    .reveal-section.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      html { scroll-behavior: auto !important; }
+    }
+
+    /* Hide default details marker */
+    details > summary::-webkit-details-marker {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-charcoal selection:text-ivory overflow-x-hidden">
+
+  <!-- Sticky Navigation -->
+  <header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-colors duration-surface-enter ease-surface-enter bg-transparent text-ivory">
+    <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <!-- Left: Wordmark -->
+      <a href="#hero" class="font-headline text-headline-sm uppercase tracking-widest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-current">
+        <span data-design-text-token="headline-sm">NOREL</span>
+      </a>
+
+      <!-- Center: Desktop Links -->
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../work/Work.html" data-nav-target="work" class="nav-spy-link font-body text-label-lg pb-gutter-xs border-b border-transparent hover:opacity-75 transition-all duration-state-change">
+          <span data-design-text-token="label-lg">Work</span>
+        </a>
+        <a href="../services-overview/ServicesOverview.html" data-nav-target="services" class="nav-spy-link font-body text-label-lg pb-gutter-xs border-b border-transparent hover:opacity-75 transition-all duration-state-change">
+          <span data-design-text-token="label-lg">Services</span>
+        </a>
+        <a href="../approach-overview/ApproachOverview.html" data-nav-target="approach" class="nav-spy-link font-body text-label-lg pb-gutter-xs border-b border-transparent hover:opacity-75 transition-all duration-state-change">
+          <span data-design-text-token="label-lg">Approach</span>
+        </a>
+        <a href="#studio" data-nav-target="studio" class="nav-spy-link font-body text-label-lg pb-gutter-xs border-b border-transparent hover:opacity-75 transition-all duration-state-change">
+          <span data-design-text-token="label-lg">Studio</span>
+        </a>
+      </nav>
+
+      <!-- Right: CTA + Mobile Menu Toggle -->
+      <div class="flex items-center gap-gutter-md">
+        <a href="#contact" id="nav-cta" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-gutter-sm border border-current rounded-xs uppercase transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">LET&#39;S TALK</span>
+        </a>
+
+        <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xs border border-current/40 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Navigation -->
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between px-page-margin-mobile py-gutter-lg">
+    <div class="flex items-center justify-between h-14">
+      <a href="#hero" class="mobile-nav-link font-headline text-headline-sm uppercase tracking-widest text-on-surface">
+        <span data-design-text-token="headline-sm">NOREL</span>
+      </a>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface hover:bg-surface-container">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <nav aria-label="Mobile links" class="flex flex-col gap-gutter-lg my-auto">
+      <a href="../work/Work.html" class="mobile-nav-link font-headline text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-gutter-md">Work</a>
+      <a href="../services-overview/ServicesOverview.html" class="mobile-nav-link font-headline text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-gutter-md">Services</a>
+      <a href="../approach-overview/ApproachOverview.html" class="mobile-nav-link font-headline text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-gutter-md">Approach</a>
+      <a href="#studio" class="mobile-nav-link font-headline text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-gutter-md">Studio</a>
+    </nav>
+
+    <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-md">
+      <a href="#contact" class="mobile-nav-link inline-flex items-center justify-center w-full bg-primary text-on-primary px-gutter-xl py-gutter-md rounded-xs uppercase">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">LET&#39;S TALK</span>
+      </a>
+      <p class="font-body text-body-md text-on-surface-variant">Thoughtful renovations. Better living.</p>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- SECTION 01 — HERO -->
+    <section id="hero" class="relative min-h-[540px] md:min-h-[640px] lg:min-h-[798px] flex flex-col justify-end overflow-hidden bg-charcoal text-ivory" data-stitch-vh="lg:min-h-[798px]===lg:min-h-[78vh]">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQj39LNkfB-FlDlhvUkpXq_7HIr5N-QYIrdxVqB24DzmhsHloUCBLcoUkvAK5KRMSWyKGxe9_GHZvjR7qmoALCUciKupZWuaezkpRtf_J9x0zQXi8B01Ww0Cs8w2fVr2MRephdghUIwKQdwp08vxmF--xSQpGIXL4z1M2kssXcY3uQ_71YpHVAMC1OkP3ddu0bWFH6W81YyLMKj_SZuXbXauWEKdXvurCs9aKSdQ3wB8R1XPQ" alt="Warm contemporary open-plan living room and kitchen with curved bouclé sofa, travertine coffee table, and soft natural daylight" class="absolute inset-0 w-full h-full object-cover object-center">
+      <!-- Subtle top & bottom scrims for crisp text contrast without obscuring the room -->
+      <div aria-hidden="true" class="absolute inset-0" style="background: linear-gradient(180deg, rgba(48,48,45,0.74) 0%, rgba(48,48,45,0.12) 22%, rgba(48,48,45,0.22) 38%, rgba(48,48,45,0.78) 54%, rgba(48,48,45,0.88) 72%, rgba(48,48,45,0.94) 100%);"></div>
+
+      <div class="relative z-10 w-full max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin pt-32 pb-gutter-2xl md:pb-section-mobile">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+          <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-ivory">
+              RESIDENTIAL RENOVATION &amp; REMODELING
+            </span>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-ivory text-balance max-w-3xl">
+              A better feeling of home.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-ivory/90 text-pretty max-w-xl">
+              We transform kitchens, bathrooms and living spaces through thoughtful design, quality craftsmanship and attention to every detail.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="../work/Work.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-ivory text-charcoal px-gutter-xl py-gutter-md rounded-xs uppercase transition-colors duration-state-change ease-state-change hover:bg-warm-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">EXPLORE OUR WORK</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#approach" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent text-ivory border border-ivory/75 px-gutter-xl py-gutter-md rounded-xs uppercase transition-colors duration-state-change ease-state-change hover:bg-ivory/15 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">OUR APPROACH</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Understated Scroll Indicator -->
+          <div class="hidden lg:flex lg:col-span-4 justify-end items-end">
+            <a href="#philosophy" class="inline-flex items-center gap-gutter-sm text-ivory/85 hover:text-ivory transition-colors duration-state-change">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">Scroll</span>
+              <span class="material-symbols-outlined text-ivory" aria-hidden="true">south</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 02 — INTRODUCTION / PHILOSOPHY -->
+    <section id="philosophy" class="reveal-section bg-surface py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-center">
+          <div class="lg:col-span-5">
+            <div class="overflow-hidden rounded-xs bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAGUtTtRVdB6Z010Y3IxWbwOBFC1-tzJZKylDcZf70HE1cGbiElU1WLz0UGdOPqU80D4gI6QGcZxNYmewiXBIGOuFKN5mxiKh7FK3aVPnUCDpX3I4Vb8MJfCz_ixEJij4TPK9pS53CdsGX0RJUb-lFHsmu2FKyAce3pGjFtx8VZ_sRZUeyjzXI3-Q0497gxX_H-RJtfnhisaAScDeWtrDeziof4IHniBI28C4Eo6_mjCkTr8t3uRXm7_FH3" alt="Sculptural cream bouclé armchair beside a travertine side table, warm brass floor lamp, and textured plaster wall" class="w-full aspect-[3/4] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 lg:col-start-7 flex flex-col gap-gutter-lg">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">
+              01 / A MORE THOUGHTFUL APPROACH
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+              Good design changes how a space looks. Thoughtful renovation changes how it feels.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty max-w-prose">
+              At NOREL, we believe a home should be more than beautiful. It should feel right for the way you live. Every renovation begins with understanding the space, the people who use it and the small details that make everyday living better.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03 — OUR EXPERTISE / SERVICES -->
+    <section id="services" class="reveal-section bg-surface-container py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-2xl">
+        <!-- Section Header -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end border-b border-outline-variant pb-gutter-xl">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">
+              02 / WHAT WE DO
+            </span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Spaces transformed with purpose.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose">
+              From individual rooms to complete residential renovations, we create thoughtful spaces that balance beauty, comfort and everyday functionality.
+            </p>
+          </div>
+        </div>
+
+        <!-- Service 01: Kitchen Remodeling (Large Left Image, Right Editorial Text) -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 overflow-hidden rounded-xs bg-surface-muted">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4q_j8w7dGQq2Ja9Nn5bASjC7vSzQ89P3CUbl5M7b9mYO2bHWOeu9vMJ5vjBxq4tqo0GS3i5yoh9B8Pi9W0kvEWjwEs283kisX6bGy9OosU53J9YPmeNmS2Bvrdwbl_wVPkAWiBDrfco7QWp4G7tKto2AyqCFR-jCK4fCcS4rXc5tS7l6oSe2i37a90ZEIKxGnkak5gTK3H0UyElcFvukDvNyYiXT9PniqkXJiU3smohPbikYONCel0GeyvFTlp3I" alt="Custom kitchen remodel with curved travertine island, bouclé barstools, light oak niches, and brushed brass pendant" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+          </div>
+          <div class="lg:col-span-4 lg:col-start-9 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">01 — SERVICE</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+              Kitchen Remodeling
+            </h3>
+            <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">
+              A place where functionality meets timeless design. We transform kitchens into beautiful spaces made for everyday moments.
+            </p>
+          </div>
+        </article>
+
+        <!-- Service 02: Bathroom Renovation (Left Editorial Text, Right Portrait Image) -->
+        <article class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-4 lg:order-1 order-2 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">02 — SERVICE</span>
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+              Bathroom Renovation
+            </h3>
+            <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">
+              Thoughtfully designed bathrooms that bring calm, comfort and refinement into your daily routine.
+            </p>
+          </div>
+          <div class="lg:col-span-7 lg:col-start-6 lg:order-2 order-1 overflow-hidden rounded-xs bg-surface-muted">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVvRXY39uZd6qIc98Zfk3BqniuTaHQ7fjeVc6VRzlgI0u8DjhnLpHXQh0BPMrSsN-44axwAqoUe3Onbaui8NXXriWAFKJ7pCf8syC1nUsxdz32kC1oCjETCwPnZIMPAts-cvqcy0aLiGd5w_tNN_N8wMj9f1pT7W8UIXQdU6vf0RdC7Q7WLGAxQ9qNajN-yHS0gln6wSKtN9lb5k2TtONel8kp06t6fy93KbvHgInbeptNc9CRVhejED4eYcBjB_4" alt="Serene limestone bathroom with fluted wood vanity, freestanding soaking tub, backlit mirror, and warm indirect lighting" class="w-full aspect-[4/3] lg:aspect-[5/4] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+          </div>
+        </article>
+
+        <!-- Service 03: Whole-Home Transformation (Wide Panoramic Composition) -->
+        <article class="flex flex-col gap-gutter-lg pt-gutter-md">
+          <div class="overflow-hidden rounded-xs bg-surface-muted">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHrTl1uUIZg2-SOLtVobV8hileb_LuuZVTvlYpidgLStsl1orDfgTBngMdiQko-iMPYnTfgGRT39kX2QW-YOcxvGz9MmEEyM28oteAwvfMHGkwOS4qFRjUS_utB9dlMPQTc284ZRJNUt_85VC43bVc_DLPKVaW3Ri4y3AD4yRSw8KGcRAMnABSh3-MTng-lX9D5NxzNioBEyycAU7ET_CWdVKVRl6GEnnBQc7vYkeKxjWxNyhvEOFiaYFB-EzySimb" alt="Cohesive open-concept living, dining, and kitchen renovation in soft ivory, limestone, and light oak" class="w-full aspect-[16/10] md:aspect-[16/8] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-md items-center">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">03 — SERVICE</span>
+              <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">
+                Whole-Home Transformation
+              </h3>
+            </div>
+            <div class="lg:col-span-6 lg:col-start-7">
+              <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty">
+                A complete approach to reimagining your home, creating harmony between spaces, materials and everyday living.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 04 — SELECTED PROJECTS -->
+    <section id="work" class="reveal-section bg-surface py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-xl">
+        <!-- Header & Filters -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">
+              03 / A SELECTION OF OUR WORK
+            </span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              Spaces with a story to tell.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose">
+              Every home has its own character. Explore a selection of renovation concepts shaped by thoughtful design, refined materials and a better understanding of everyday living.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="border-b border-outline-variant">
+          <div role="tablist" aria-label="Project categories" class="flex flex-wrap items-center gap-gutter-lg md:gap-gutter-xl pb-gutter-sm">
+            <button type="button" role="tab" data-filter="all" aria-selected="true" class="project-filter-btn pb-gutter-sm -mb-[9px] border-b-2 border-primary text-on-surface uppercase transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">ALL PROJECTS</span>
+            </button>
+            <button type="button" role="tab" data-filter="kitchens" aria-selected="false" class="project-filter-btn pb-gutter-sm -mb-[9px] border-b-2 border-transparent text-on-surface-variant uppercase transition-colors duration-state-change hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">KITCHENS</span>
+            </button>
+            <button type="button" role="tab" data-filter="bathrooms" aria-selected="false" class="project-filter-btn pb-gutter-sm -mb-[9px] border-b-2 border-transparent text-on-surface-variant uppercase transition-colors duration-state-change hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">BATHROOMS</span>
+            </button>
+            <button type="button" role="tab" data-filter="whole-home" aria-selected="false" class="project-filter-btn pb-gutter-sm -mb-[9px] border-b-2 border-transparent text-on-surface-variant uppercase transition-colors duration-state-change hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">WHOLE HOME</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Asymmetrical Editorial Gallery Grid -->
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-12 gap-x-gutter-xl gap-y-gutter-2xl pt-gutter-md">
+          <!-- Project 1: THE ALDER HOUSE (7 cols) -->
+          <article data-category="kitchens" class="project-card md:col-span-7 flex flex-col gap-gutter-md">
+            <a href="../work/Work.html#alder-house" class="block overflow-hidden rounded-xs bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVFWgWaxhG_ZTE5BofRI3H60BSKjBygw4eW_Ox94sHBLctsjWgzD5RZZdfkvL3-EDYyfFPqQgyeLK-z-lfZuOayiO5B4tVik4mTsacsk-vOypN5pQv_G_NREhe4cMmtyxBGb2Re_VcWkmzsGgVKzvRfoYNU91MpvyYHjwKXWkfojy3oA30F5HSZblO3tt_krAg9lfi_a2Ud9gHBh9b-fBizI7JDmQr_Gse62bxl54-7CWidIF1Eg0yqfJ7rebV" alt="The Alder House kitchen concept with curved travertine island and warm oak shelving" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+            </a>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">01 · CONCEPT PROJECT · Kitchen Remodeling</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">THE ALDER HOUSE</h3>
+              </div>
+              <a href="../work/Work.html#alder-house" class="inline-flex items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="body-md" class="font-body text-body-md">Contemporary warmth.</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: THE STILLWATER BATH (5 cols, portrait) -->
+          <article data-category="bathrooms" class="project-card md:col-span-5 flex flex-col gap-gutter-md">
+            <a href="../work/Work.html#stillwater-bath" class="block overflow-hidden rounded-xs bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqIH4mQCtj-G6rRY6bpVOp-MoCcQF15CIMayYpSWb1NNNNEXR4gh44fCv1Unt4WdptUYHhJsN8FUGNHu4jDVCWJZ0TU-aQXAxzFkUhfHneI_3g6lrPM3-yffgnl01-qu6L8k2QCy76RgI5fI2qfKKbBhLAJ5UtUqJR10lZYD3pECkHWTA6iLVagBu_wyhlPKUtNKacHqx1ktczsuydSdB7fuzKI9X9qfjmoTERqO2vhJqIoQewfbDD7VbcO3mneoN73QY" alt="The Stillwater Bath concept with limestone walls, soaking tub, and fluted oak vanity" class="w-full aspect-[3/4] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+            </a>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">02 · CONCEPT PROJECT · Bathroom Renovation</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">THE STILLWATER BATH</h3>
+              </div>
+              <a href="../work/Work.html#stillwater-bath" class="inline-flex items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="body-md" class="font-body text-body-md">A quieter kind of luxury.</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: THE OAKLINE RESIDENCE (5 cols) -->
+          <article data-category="whole-home" class="project-card md:col-span-5 flex flex-col gap-gutter-md">
+            <a href="../work/Work.html#oakline-residence" class="block overflow-hidden rounded-xs bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCIuda76HYkmOaX1JObxuCvI-mSWhyG-yxrsk7o_qr8ZL9wEefWDZUJilVeqHEEUFMqeMPoy2tijteA8JjA91mAjxQ92scvO2MwKJ_jgDZGVASC3_-pUQhbVJRzGum8lrKExxxR7SEirnauwNf9hNbGI_-dXumAo399XrjERQ9BKLHz8LiV78GqZtzrtZdKzM3PHfFm8-l7raCor_P9oia9QMDv9xltUT3pE2BSsmiszOjnPjxklgfmZxQU21Pr4mM" alt="The Oakline Residence open-plan living, dining, and kitchen transformation" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+            </a>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">03 · CONCEPT PROJECT · Whole-Home Transformation</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">THE OAKLINE RESIDENCE</h3>
+              </div>
+              <a href="../work/Work.html#oakline-residence" class="inline-flex items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="body-md" class="font-body text-body-md">Natural harmony.</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: THE SLOW HOUSE (7 cols) -->
+          <article data-category="whole-home" class="project-card md:col-span-7 flex flex-col gap-gutter-md">
+            <a href="../work/Work.html#slow-house" class="block overflow-hidden rounded-xs bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBaQlrgdPgyFsRGLIwWogjAou2CkwpSx8aq8hcRZBbrS9uPHiUE8mLd3l1KTz5srgfzuQVltF0W4u3YCbfPYSmQSBzNw77hHTrlKt6Prc9JA8S5U4lehY97T6KXx8MbKVqowaTnoTJDhMW2A8HNgR56_Jww-gRDLIcpBna5wzzuhj7jDPXHIBeq7TdTCqasB7BC4tcZzn-usG47tpchAYhUOXYL8Q0yyHzGEF8x5E_3yMiWyjm8yKTtYjognp8" alt="The Slow House living space with curved ivory bouclé sofa, travertine coffee table, and linen cushions" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+            </a>
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm border-b border-outline-variant pb-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">04 · CONCEPT PROJECT · Interior Renovation</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">THE SLOW HOUSE</h3>
+              </div>
+              <a href="../work/Work.html#slow-house" class="inline-flex items-center gap-gutter-xs text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+                <span data-design-text-token="body-md" class="font-body text-body-md">Timeless simplicity.</span>
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="flex justify-start md:justify-end pt-gutter-md">
+          <a href="../work/Work.html" class="inline-flex items-center gap-gutter-sm border-b border-primary pb-gutter-xs text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">VIEW ALL PROJECTS</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 05 — BEFORE & AFTER -->
+    <section id="transformation" class="reveal-section bg-surface-container py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">
+              04 / THE ART OF TRANSFORMATION
+            </span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              The difference is in the transformation.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose">
+              See how thoughtful design and careful execution can completely change the experience of a space. Drag the divider to compare.
+            </p>
+          </div>
+        </div>
+
+        <!-- Draggable Before/After Comparison -->
+        <div id="ba-container" class="relative w-full aspect-[4/3] md:aspect-[16/9] overflow-hidden rounded-xs select-none bg-surface-muted touch-pan-y">
+          <!-- AFTER (Base full layer) -->
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYBFEazWHcwsdSYLqfSUkExImTj4Bla3wptRUd-djVxF3IFU6Cg-HuYRVC_tT8Dspp-ft5Tyf_JejEmmMlJg9QkcRuzT6Y9jLVjBdzlD3k1oGJ4WYB2YdIZLX5N7VUwg2gV60mv8awxQeS96xBza4P3foyMmuBK0MUdFy7W7N-MbZu0d0j_Yb4Cvht3Lmw4W7U4svwNhHb1vbpSpE-xtFZSvd3jHu0s3OUFJ5njZejivgbOvRfWryoLw" alt="Renovated kitchen with light plaster hood, warm cabinetry, stone backsplash, and oak flooring" draggable="false" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none">
+
+          <!-- BEFORE (Clipped overlay layer) -->
+          <div id="ba-before-layer" class="absolute inset-0 overflow-hidden pointer-events-none" style="clip-path: inset(0 50% 0 0);">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDfJRCC1CjjkByysWpL6jiiXKCAk1ck74SAoO9Bx4gwGKI1d1N8SU3ab7uScbOjQK0ZT6kfEvahuz11iCQD5uwouhEI58HYPA3_p4J027HbAJrecOMvB_nhyDE0DKIdHIsgdDJ3xH1IBVk1tE-sDau8C7DZzcu5ZlHYnz1t6DDSV_S_sle7gIA4t3s0HDv7KPvgNZc2qizLTxd0AQX2GZBCn-iqwmXyPIZmk4OH3n9iCFJPacMwBkP_7hs" alt="Original kitchen before renovation with dark oak cabinets and dated linoleum floor" draggable="false" class="absolute inset-0 w-full h-full object-cover object-center pointer-events-none">
+          </div>
+
+          <!-- Labels -->
+          <span data-design-text-token="label-sm" class="absolute top-gutter-md left-gutter-md z-10 bg-charcoal/80 text-ivory px-gutter-md py-gutter-xs rounded-xs font-body text-label-sm uppercase pointer-events-none">BEFORE</span>
+          <span data-design-text-token="label-sm" class="absolute top-gutter-md right-gutter-md z-10 bg-ivory/90 text-charcoal px-gutter-md py-gutter-xs rounded-xs font-body text-label-sm uppercase pointer-events-none">AFTER</span>
+
+          <!-- Vertical Divider & Drag Handle -->
+          <div id="ba-handle" role="slider" tabindex="0" aria-label="Before and after comparison slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" class="absolute top-0 bottom-0 z-20 -translate-x-1/2 flex items-center justify-center cursor-ew-resize focus-visible:outline-none" style="left: 50%;">
+            <div class="w-1 h-full bg-ivory"></div>
+            <div class="absolute w-11 h-11 rounded-full bg-ivory text-charcoal border border-outline flex items-center justify-center">
+              <span class="material-symbols-outlined text-charcoal" aria-hidden="true">drag_indicator</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 06 — OUR APPROACH -->
+    <section id="approach" class="reveal-section bg-surface py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-2xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">
+              05 / FROM FIRST IDEA TO FINAL DETAIL
+            </span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              A clear process. A considered result.
+            </h2>
+          </div>
+          <div class="lg:col-span-5">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose">
+              A thoughtful renovation starts with understanding what matters. Our approach keeps every stage intentional, organized and focused on the final space.
+            </p>
+          </div>
+        </div>
+
+        <!-- Horizontal Timeline on Desktop / Vertical Sequence on Mobile -->
+        <ol class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <li class="border-t border-outline pt-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">01</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Discover</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              We begin by understanding your home, your priorities and what you would like to change.
+            </p>
+          </li>
+
+          <li class="border-t border-outline pt-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">02</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Plan</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              We define the direction, consider materials and establish a clear renovation plan.
+            </p>
+          </li>
+
+          <li class="border-t border-outline pt-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">03</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Transform</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              The renovation takes shape through careful execution and attention to every detail.
+            </p>
+          </li>
+
+          <li class="border-t border-outline pt-gutter-lg flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">04</span>
+            <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Reveal</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              The final details come together, creating a space that feels more beautiful, functional and personal.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION 06B — CLIENT STORIES / TESTIMONIALS -->
+    <section id="client-stories" aria-label="Client stories" class="reveal-section bg-surface border-t border-outline-variant py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-2xl">
+        <!-- Section Header -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">
+                CLIENT STORIES
+              </span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant px-gutter-sm py-gutter-xs border border-outline-variant rounded-xs">
+                Illustrative Demonstration
+              </span>
+            </div>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-on-surface text-balance">
+              A better experience, remembered.
+            </h2>
+          </div>
+          <div class="lg:col-span-5 flex flex-col gap-gutter-md lg:items-end">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose">
+              Every transformation is personal. Discover the experiences behind the spaces, and what it means to create a home that feels right.
+            </p>
+          </div>
+        </div>
+
+        <!-- Editorial Testimonial Carousel -->
+        <div id="stories-carousel" tabindex="0" aria-roledescription="carousel" aria-label="Illustrative client stories" class="flex flex-col gap-gutter-xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+          <div id="stories-track" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch touch-pan-y">
+            <!-- Story 01 — Kitchen Remodeling -->
+            <article data-story-index="0" class="story-card flex flex-col justify-between gap-gutter-xl p-gutter-xl rounded-xs border border-outline-variant bg-surface-container/60 transition-colors duration-surface-enter ease-surface-enter">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span aria-hidden="true" class="font-headline text-display-md text-muted-taupe leading-none select-none">“</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">01 · SAMPLE</span>
+                </div>
+                <blockquote data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface text-pretty">
+                  “From the first conversation, the entire vision felt thoughtful and clear. The finished kitchen feels more open, welcoming and beautifully suited to the way we live.”
+                </blockquote>
+              </div>
+
+              <footer class="border-t border-outline-variant pt-gutter-md flex items-center gap-gutter-md">
+                <div aria-hidden="true" class="w-11 h-11 rounded-full border border-outline bg-surface flex items-center justify-center shrink-0">
+                  <span class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">01</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface font-medium">Illustrative client feedback</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Kitchen Remodeling</span>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Story 02 — Bathroom Renovation (Default active center card on desktop) -->
+            <article data-story-index="1" class="story-card flex flex-col justify-between gap-gutter-xl p-gutter-xl rounded-xs border border-primary bg-surface-container transition-colors duration-surface-enter ease-surface-enter">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span aria-hidden="true" class="font-headline text-display-md text-on-surface leading-none select-none">“</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">02 · SAMPLE</span>
+                </div>
+                <blockquote data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface text-pretty">
+                  “What was once an ordinary bathroom has become one of our favorite spaces at home. The materials, lighting and small details make such a difference.”
+                </blockquote>
+              </div>
+
+              <footer class="border-t border-outline-variant pt-gutter-md flex items-center gap-gutter-md">
+                <div aria-hidden="true" class="w-11 h-11 rounded-full border border-outline bg-surface flex items-center justify-center shrink-0">
+                  <span class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">02</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface font-medium">Illustrative client feedback</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Bathroom Renovation</span>
+                </div>
+              </footer>
+            </article>
+
+            <!-- Story 03 — Whole-Home Transformation -->
+            <article data-story-index="2" class="story-card flex flex-col justify-between gap-gutter-xl p-gutter-xl rounded-xs border border-outline-variant bg-surface-container/60 transition-colors duration-surface-enter ease-surface-enter">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span aria-hidden="true" class="font-headline text-display-md text-muted-taupe leading-none select-none">“</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">03 · SAMPLE</span>
+                </div>
+                <blockquote data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface text-pretty">
+                  “The transformation brought a completely different feeling to our home. Everything feels more connected, comfortable and considered.”
+                </blockquote>
+              </div>
+
+              <footer class="border-t border-outline-variant pt-gutter-md flex items-center gap-gutter-md">
+                <div aria-hidden="true" class="w-11 h-11 rounded-full border border-outline bg-surface flex items-center justify-center shrink-0">
+                  <span class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">03</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs min-w-0">
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface font-medium">Illustrative client feedback</span>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Whole-Home Transformation</span>
+                </div>
+              </footer>
+            </article>
+          </div>
+
+          <!-- Carousel Controls: Pagination Dots + Arrow Buttons -->
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md border-t border-outline-variant pt-gutter-lg">
+            <div class="flex items-center gap-gutter-sm" role="tablist" aria-label="Select client story">
+              <button type="button" role="tab" data-story-dot="0" aria-selected="false" aria-label="Show story 1 of 3" class="story-dot-btn w-6 h-1.5 rounded-full bg-outline-variant transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"></button>
+              <button type="button" role="tab" data-story-dot="1" aria-selected="true" aria-label="Show story 2 of 3" class="story-dot-btn w-8 h-1.5 rounded-full bg-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"></button>
+              <button type="button" role="tab" data-story-dot="2" aria-selected="false" aria-label="Show story 3 of 3" class="story-dot-btn w-6 h-1.5 rounded-full bg-outline-variant transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"></button>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm">
+              <span id="story-status" aria-live="polite" data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums mr-gutter-sm">
+                02 / 03
+              </span>
+              <button id="story-prev" type="button" aria-label="Previous client story" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline bg-surface text-on-surface transition-colors duration-state-change hover:bg-primary hover:text-on-primary hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+              </button>
+              <button id="story-next" type="button" aria-label="Next client story" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline bg-surface text-on-surface transition-colors duration-state-change hover:bg-primary hover:text-on-primary hover:border-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07 — OUR PRINCIPLES / WHY NOREL -->
+    <section id="studio" class="reveal-section bg-surface-container py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">
+                06 / THE NOREL DIFFERENCE
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                A better way to think about home.
+              </h2>
+              <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty max-w-prose">
+                We believe the best renovations are not simply about changing what you see. They are about understanding how a home works, how it feels and how it can serve you better.
+              </p>
+            </div>
+
+            <div class="border-t border-outline-variant">
+              <div class="border-b border-outline-variant py-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Thoughtful Design</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Every decision should have a purpose, from the overall layout to the smallest finishing detail.
+                </p>
+              </div>
+              <div class="border-b border-outline-variant py-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Considered Materials</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Beautiful materials, chosen for their character, quality and ability to work together.
+                </p>
+              </div>
+              <div class="border-b border-outline-variant py-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Careful Execution</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  A disciplined approach to details, consistency and the overall renovation experience.
+                </p>
+              </div>
+            </div>
+
+            <!-- Compact Material Showcase -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">
+                SIGNATURE PALETTE
+              </span>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="h-16 w-full overflow-hidden rounded-xs border border-outline bg-warm-white">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCktPJLxEnGExchYpEkkY6oV3mqcBaWuXOZdFa73cCyHumlzaXKV_xSi3Mm-5Bxsn5PgCaowFeMjTJIwAFdP98T6yP5d5En8Bk1NcBSacw80KTvH5cO60fEO1e0FPY3uvIWNsZ6t4IooL1cWJXIYAOm-GM-E7j2C9stJEUhH1L3hHnIECyGyX5_JQoK51uLqPSe0zrCmi_yNqXfqE2xpi5SQkEsE7WjgC7qn8koCTGjjXkDKmYJ7FxB" alt="Honed natural limestone surface texture" loading="lazy" class="w-full h-full object-cover">
+                  </div>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface">Limestone</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="h-16 w-full overflow-hidden rounded-xs border border-outline bg-ivory">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5Z-wuGXuTEh1WFpIUwqQX_x14pzwkWUEZQ1X2bWYZDZprPhvvmyAu32WDB7StQmmtVRBV4w74zHI_orI5mik_omPTj_C_FZsa7hFRzHHqR94hiGcbYSyL08afDyg_aPx0bSRpPUeW2nx2icdDcfVe2R-9niBY-AFw2cQBku21OA9cdkmz8g7HOnODFMt9TJfgP9VO56_eaPJKYIQVdPtFB6N-0om7PHkRMKY4nqbaseOI7Hw" alt="Cream woven bouclé upholstery texture" loading="lazy" class="w-full h-full object-cover">
+                  </div>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface">Bouclé</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="h-16 w-full overflow-hidden rounded-xs border border-outline bg-natural-stone">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrBst_ZN2GOFlXLk0lJ7rmNEXg7sRgk0aVlxSJdEEDfKo3Mie6EeF8nVPHqnGDP6d3KbD7n6rxZ6gpXNB5vbm1lnPs4sg5hdtxW8DEVHEaFLa9-ugqZdZX0Ic6iEvFMq_8jHNfhEUNVYfAcwSXY1TQsMzxqeN6cQ3tPG8MrBpcusuRru7JG2R-BzEjCdxQSwW4rava-Kn2yLaXYlLr2d6x4ICCtP0Ui4f7CGD3XiMu5HX3s" alt="Light European white oak wood grain texture" loading="lazy" class="w-full h-full object-cover">
+                  </div>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface">Light Oak</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <div class="h-16 w-full overflow-hidden rounded-xs border border-outline bg-muted-taupe">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5D2NjO77upUp0gB7yN3fVlJ09DCWUDNzJ7E7P-y7sfupd3rzG77WRFMhyfQUkOPFW_gNj-z_ATC6uKa3NpsvRxyeSfc_muU9VyURkY-28y1QJ9ywZ1ZoFbfv_W5UFVfgx_o4forPVkVsSFI8rBpmwlqcz0jAxHQecJWV-jz_-TZWg5B4Fdecavtowi2rZUMuAabHaAFbGyDWaiB1izAgY_y-ZsKIDp0Hw7stp8QW8URyNuS2-o5H_" alt="Brushed champagne metal hardware texture" loading="lazy" class="w-full h-full object-cover">
+                  </div>
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface">Champagne Metal</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="overflow-hidden rounded-xs bg-surface-muted">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcpB8N6pvoVVNYvQTgPEj5k151FW-mSp05bL8pfrDWDeiwYhXVrMSDcDk9m1W-_Qjav-okKwSBX0PC9eJRcG42grA0LKyRWepBnz3Kuble6nAepopkYAiW_NH3jAqAu4TdCnoajwdBWcMvtEGZFZ4hL-XOq19AsHIsNIZ8jqteqXrBR8A7RRvp45EBjmkuc1OtB5Y29Zia0Ng0vrkgi1HwKoCqZgciNner_Ec8a86f7OQV_7lFUSwrcLIJBTkyRAw" alt="Architectural material board with travertine stone, light oak, textured plaster, bouclé fabric swatches, and floor plan sketches" class="w-full aspect-[3/4] object-cover transition-transform duration-image-hover ease-image-hover hover:scale-[1.03]">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 08 — FAQ -->
+    <section id="faq" class="reveal-section bg-surface py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-start">
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant tabular-nums">
+              07 / GOOD TO KNOW
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+              A few things worth knowing.
+            </h2>
+          </div>
+
+          <div class="lg:col-span-8">
+            <!-- COMPONENT: accordion-group -->
+            <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="border-t border-outline-variant">
+              <details name="faq-group" open class="group border-b border-outline-variant py-gutter-lg">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">What types of renovation projects does NOREL focus on?</span>
+                  <span class="material-symbols-outlined text-on-surface transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                    NOREL focuses on residential transformations, including kitchen remodeling, bathroom renovation, interior updates and complete home renovations.
+                  </p>
+                </div>
+              </details>
+
+              <details name="faq-group" class="group border-b border-outline-variant py-gutter-lg">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">Can I renovate just one room?</span>
+                  <span class="material-symbols-outlined text-on-surface transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                    Yes. A project can focus on an individual space or cover a complete home, depending on your needs.
+                  </p>
+                </div>
+              </details>
+
+              <details name="faq-group" class="group border-b border-outline-variant py-gutter-lg">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">How does a renovation project begin?</span>
+                  <span class="material-symbols-outlined text-on-surface transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                    It begins with a conversation about your home, priorities and the changes you have in mind.
+                  </p>
+                </div>
+              </details>
+
+              <details name="faq-group" class="group border-b border-outline-variant py-gutter-lg">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">Can materials and finishes be discussed during planning?</span>
+                  <span class="material-symbols-outlined text-on-surface transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                    Yes. Material selection and finishing details are important parts of creating a coherent and comfortable home.
+                  </p>
+                </div>
+              </details>
+
+              <details name="faq-group" class="group border-b border-outline-variant py-gutter-lg">
+                <summary class="flex items-center justify-between gap-gutter-md cursor-pointer list-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+                  <span data-design-text-token="title-lg" class="font-body text-title-lg text-on-surface">What makes a thoughtful renovation different?</span>
+                  <span class="material-symbols-outlined text-on-surface transition-transform duration-state-change group-open:rotate-45 shrink-0" aria-hidden="true">add</span>
+                </summary>
+                <div class="pt-gutter-md pr-gutter-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                    It considers both appearance and everyday functionality, ensuring the finished space feels beautiful, practical and personal.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09 — FINAL CALL TO ACTION -->
+    <section id="contact" class="reveal-section relative overflow-hidden bg-charcoal text-ivory py-section-mobile md:py-section">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpEdPDEZHzklKnPfFfGoXnPcju3r98nhpO-m0ePryU84t25efWr59kemCIFYJaJ4N4Klp_RIdvebU0wX0T4JyZUA1OM_qQ-Nzutro-6dxsnJQrBzbs2w46PfCJuH4tJ3bQ1yyKAdgATfel3cBhVryXv8AL-8zUYVhogJZPSYeeUikNfDFlOs_jFTrO4HbjdhQ0vtudEuOK4ktg3Jbv8DrjNfFOmXnmBF4HJvQVR3j_HsonFALHspAgO4U" alt="Warm evening residential home interior and kitchen with warm natural materials" class="absolute inset-0 w-full h-full object-cover object-center">
+      <div aria-hidden="true" class="absolute inset-0" style="background: rgba(48,48,45,0.62);"></div>
+
+      <div class="relative z-10 max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin py-gutter-2xl">
+        <div class="max-w-2xl flex flex-col items-start gap-gutter-lg">
+          <h2 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-ivory text-balance">
+            Your home has more to become.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-ivory/90 text-pretty max-w-lg">
+            Every great transformation begins with an idea. Let&#39;s imagine what&#39;s possible.
+          </p>
+          <!-- COMPONENT: button-with-icon -->
+          <a href="mailto:studio@replace-with-your-email.example?subject=Renovation%20Inquiry%20%E2%80%94%20NOREL" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm bg-ivory text-charcoal px-gutter-xl py-gutter-md rounded-xs uppercase transition-colors duration-state-change ease-state-change hover:bg-warm-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">LET&#39;S TALK</span>
+            <span class="material-symbols-outlined text-charcoal" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- SECTION 10 — SIGNATURE FOOTER -->
+  <footer class="bg-surface text-on-surface border-t border-outline-variant pt-section-mobile md:pt-section pb-gutter-2xl">
+    <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-2xl">
+      <!-- Top Row: Oversized Signature Wordmark + Prominent Contact Action -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-end border-b border-outline-variant pb-gutter-2xl">
+        <div class="md:col-span-7 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg uppercase tracking-widest text-on-surface">NOREL</span>
+          <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant">
+            Thoughtful renovations. Better living.
+          </p>
+        </div>
+
+        <div class="md:col-span-5 flex flex-col items-start md:items-end gap-gutter-md">
+          <a href="mailto:studio@replace-with-your-email.example?subject=Renovation%20Inquiry%20%E2%80%94%20NOREL" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md rounded-xs uppercase transition-colors duration-state-change ease-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">LET&#39;S TALK</span>
+            <span class="material-symbols-outlined text-on-primary" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Bottom Row: Minimal Navigation, Contact & Copyright -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-start">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Studio</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-sm text-pretty">
+            Residential renovation and remodeling studio focused on calm, tactile, livable homes.
+          </p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Navigation</span>
+          <nav aria-label="Footer navigation" class="flex flex-col gap-gutter-xs">
+            <a href="#hero" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Home</a>
+            <a href="../work/Work.html" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Work</a>
+            <a href="../services-overview/ServicesOverview.html" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Services</a>
+            <a href="../approach-overview/ApproachOverview.html" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Approach</a>
+            <a href="#studio" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Studio</a>
+          </nav>
+        </div>
+
+        <!-- Contact & Social Placeholders -->
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Contact</span>
+          <a href="mailto:studio@replace-with-your-email.example" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change break-all">
+            studio@replace-with-your-email.example
+          </a>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#contact" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Instagram</a>
+            <a href="#contact" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Pinterest</a>
+            <a href="#contact" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-outline-variant pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          © 2026 NOREL. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // 1. Sticky Navigation Transition
+      var header = document.getElementById('site-header');
+      function updateHeader() {
+        if (!header) return;
+        if (window.scrollY > 40) {
+          header.classList.remove('bg-transparent', 'text-ivory');
+          header.classList.add('bg-surface', 'text-on-surface', 'border-b', 'border-outline-variant');
+        } else {
+          header.classList.add('bg-transparent', 'text-ivory');
+          header.classList.remove('bg-surface', 'text-on-surface', 'border-b', 'border-outline-variant');
+        }
+      }
+      window.addEventListener('scroll', updateHeader, { passive: true });
+      updateHeader();
+
+      // 2. Mobile Navigation Drawer
+      var openBtn = document.getElementById('mobile-menu-open');
+      var closeBtn = document.getElementById('mobile-menu-close');
+      var mobileMenu = document.getElementById('mobile-menu');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function openMenu() {
+        if (!mobileMenu) return;
+        mobileMenu.hidden = false;
+        if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        if (closeBtn) closeBtn.focus();
+      }
+      function closeMenu() {
+        if (!mobileMenu) return;
+        mobileMenu.hidden = true;
+        if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openMenu);
+      if (closeBtn) closeBtn.addEventListener('click', closeMenu);
+      mobileLinks.forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && mobileMenu && !mobileMenu.hidden) {
+          closeMenu();
+        }
+      });
+
+      // 3. Project Category Filtering
+      var filterButtons = document.querySelectorAll('.project-filter-btn');
+      var projectCards = document.querySelectorAll('.project-card');
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var selected = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            var isActive = b === btn;
+            b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            if (isActive) {
+              b.classList.add('border-primary', 'text-on-surface');
+              b.classList.remove('border-transparent', 'text-on-surface-variant');
+            } else {
+              b.classList.remove('border-primary', 'text-on-surface');
+              b.classList.add('border-transparent', 'text-on-surface-variant');
+            }
+          });
+
+          projectCards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            if (selected === 'all' || cat === selected) {
+              card.hidden = false;
+            } else {
+              card.hidden = true;
+            }
+          });
+        });
+      });
+
+      // 4. Before & After Interactive Slider
+      var container = document.getElementById('ba-container');
+      var beforeLayer = document.getElementById('ba-before-layer');
+      var handle = document.getElementById('ba-handle');
+      var isDragging = false;
+      var currentPct = 50;
+
+      function setSliderPosition(pct) {
+        currentPct = Math.max(2, Math.min(98, pct));
+        if (beforeLayer) {
+          beforeLayer.style.clipPath = 'inset(0 ' + (100 - currentPct) + '% 0 0)';
+        }
+        if (handle) {
+          handle.style.left = currentPct + '%';
+          handle.setAttribute('aria-valuenow', Math.round(currentPct));
+        }
+      }
+
+      function updateFromClientX(clientX) {
+        if (!container) return;
+        var rect = container.getBoundingClientRect();
+        var pct = ((clientX - rect.left) / rect.width) * 100;
+        setSliderPosition(pct);
+      }
+
+      if (container && handle) {
+        container.addEventListener('pointerdown', function (e) {
+          isDragging = true;
+          container.setPointerCapture(e.pointerId);
+          updateFromClientX(e.clientX);
+        });
+        container.addEventListener('pointermove', function (e) {
+          if (!isDragging) return;
+          updateFromClientX(e.clientX);
+        });
+        container.addEventListener('pointerup', function (e) {
+          isDragging = false;
+          if (container.hasPointerCapture(e.pointerId)) {
+            container.releasePointerCapture(e.pointerId);
+          }
+        });
+        container.addEventListener('pointercancel', function () {
+          isDragging = false;
+        });
+        handle.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            setSliderPosition(currentPct - 4);
+          } else if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            setSliderPosition(currentPct + 4);
+          }
+        });
+      }
+
+      // 5. Scroll-triggered Section Reveals
+      var reveals = document.querySelectorAll('.reveal-section');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+
+      // 6. Active Navigation Scroll-Spy
+      var navLinks = document.querySelectorAll('.nav-spy-link');
+      var spySections = ['work', 'services', 'approach', 'studio']
+        .map(function (id) { return document.getElementById(id); })
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window && spySections.length) {
+        var spyObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var activeId = entry.target.id;
+              navLinks.forEach(function (link) {
+                var isMatch = link.getAttribute('data-nav-target') === activeId;
+                link.classList.toggle('border-current', isMatch);
+                link.classList.toggle('border-transparent', !isMatch);
+              });
+            }
+          });
+        }, { rootMargin: '-35% 0px -55% 0px' });
+        spySections.forEach(function (sec) { spyObserver.observe(sec); });
+      }
+
+      // 7. Client Stories Carousel
+      var storiesCarousel = document.getElementById('stories-carousel');
+      var storiesTrack = document.getElementById('stories-track');
+      var storyCards = document.querySelectorAll('.story-card');
+      var storyDots = document.querySelectorAll('.story-dot-btn');
+      var storyPrev = document.getElementById('story-prev');
+      var storyNext = document.getElementById('story-next');
+      var storyStatus = document.getElementById('story-status');
+      var activeStory = 1;
+      var totalStories = storyCards.length;
+      var touchStartX = 0;
+      var touchStartY = 0;
+
+      function renderStories() {
+        if (!totalStories) return;
+        var w = window.innerWidth;
+        var isDesktop = w >= 1024;
+        var isTablet = w >= 768 && w < 1024;
+        var secondTablet = (activeStory + 1) % totalStories;
+
+        storyCards.forEach(function (card, idx) {
+          var isActive = idx === activeStory;
+          var isVisible = isDesktop || isActive || (isTablet && idx === secondTablet);
+          card.hidden = !isVisible;
+
+          card.classList.toggle('border-primary', isActive);
+          card.classList.toggle('bg-surface-container', isActive);
+          card.classList.toggle('border-outline-variant', !isActive);
+          card.classList.toggle('bg-surface-container/60', !isActive);
+          card.classList.toggle('opacity-80', !isActive);
+          card.classList.toggle('opacity-100', isActive);
+        });
+
+        storyDots.forEach(function (dot, idx) {
+          var isActive = idx === activeStory;
+          dot.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          dot.classList.toggle('bg-primary', isActive);
+          dot.classList.toggle('w-8', isActive);
+          dot.classList.toggle('bg-outline-variant', !isActive);
+          dot.classList.toggle('w-6', !isActive);
+        });
+
+        if (storyStatus) {
+          storyStatus.textContent = '0' + (activeStory + 1) + ' / 0' + totalStories;
+        }
+      }
+
+      function setStory(nextIndex) {
+        activeStory = ((nextIndex % totalStories) + totalStories) % totalStories;
+        renderStories();
+      }
+
+      if (storyPrev) {
+        storyPrev.addEventListener('click', function () { setStory(activeStory - 1); });
+      }
+      if (storyNext) {
+        storyNext.addEventListener('click', function () { setStory(activeStory + 1); });
+      }
+      storyDots.forEach(function (dot) {
+        dot.addEventListener('click', function () {
+          var idx = parseInt(dot.getAttribute('data-story-dot'), 10);
+          if (!isNaN(idx)) setStory(idx);
+        });
+      });
+      storyCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          var idx = parseInt(card.getAttribute('data-story-index'), 10);
+          if (!isNaN(idx)) setStory(idx);
+        });
+      });
+      if (storiesCarousel) {
+        storiesCarousel.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            setStory(activeStory - 1);
+          } else if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            setStory(activeStory + 1);
+          }
+        });
+      }
+      if (storiesTrack) {
+        storiesTrack.addEventListener('touchstart', function (e) {
+          if (!e.touches.length) return;
+          touchStartX = e.touches[0].clientX;
+          touchStartY = e.touches[0].clientY;
+        }, { passive: true });
+        storiesTrack.addEventListener('touchend', function (e) {
+          if (!e.changedTouches.length) return;
+          var dx = e.changedTouches[0].clientX - touchStartX;
+          var dy = e.changedTouches[0].clientY - touchStartY;
+          if (Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)) {
+            setStory(dx < 0 ? activeStory + 1 : activeStory - 1);
+          }
+        }, { passive: true });
+      }
+      window.addEventListener('resize', renderStories);
+      renderStories();
+    })();
+  </script>
+
+
+</body></html>
+

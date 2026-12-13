@@ -1,0 +1,655 @@
+<!-- NOREL — Concept Project Detail -->
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE ALDER HOUSE — NOREL Concept Project Detail</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory': '#F6F3ED',
+        'warm-white': '#EAE5DC',
+        'soft-greige': '#D5D0C7',
+        'natural-stone': '#BDB5A8',
+        'muted-taupe': '#9D9386',
+        'charcoal': '#30302D',
+        'primary': '#30302D',
+        'on-primary': '#F6F3ED',
+        'surface': '#F6F3ED',
+        'on-surface': '#30302D',
+        'surface-container': '#EAE5DC',
+        'on-surface-container': '#30302D',
+        'surface-muted': '#D5D0C7',
+        'on-surface-muted': '#30302D',
+        'on-surface-variant': '#5F5E5B',
+        'outline': '#BDB5A8',
+        'outline-variant': '#D5D0C7',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '96px',
+        'section-mobile': '64px',
+        'page-margin': '48px',
+        'page-margin-mobile': '20px',
+      },
+      fontFamily: {
+        'display': ['"Instrument Serif"', 'sans-serif'],
+        'headline': ['"Instrument Serif"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-0.02em', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'display-md': ['56px', { lineHeight: '60px', letterSpacing: '-0.02em', fontWeight: '400' }],
+        'display-md-mobile': ['30px', { lineHeight: '34px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'headline-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.015em', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'headline-md': ['32px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '400' }],
+        'headline-sm': ['24px', { lineHeight: '30px', letterSpacing: '-0.005em', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.08em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.14em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '450ms',
+        'image-hover': '600ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-charcoal selection:text-ivory overflow-x-hidden">
+
+  <!-- Top Navigation (matches NOREL Landing shell) -->
+  <header id="site-header" class="sticky top-0 left-0 right-0 z-50 bg-surface text-on-surface border-b border-outline-variant">
+    <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+      <!-- Left: Wordmark -->
+      <a href="../norel-landing/NorelLanding.html#hero" class="font-headline text-headline-sm uppercase tracking-widest focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+        <span data-design-text-token="headline-sm">NOREL</span>
+      </a>
+
+      <!-- Center: Desktop Links -->
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../work/Work.html" class="font-body text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Work</span>
+        </a>
+        <a href="../services-overview/ServicesOverview.html" class="font-body text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Services</span>
+        </a>
+        <a href="../approach-overview/ApproachOverview.html" class="font-body text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Approach</span>
+        </a>
+        <a href="../norel-landing/NorelLanding.html#studio" class="font-body text-label-lg text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Studio</span>
+        </a>
+      </nav>
+
+      <!-- Right: CTA + Mobile Menu Toggle -->
+      <div class="flex items-center gap-gutter-md">
+        <a href="#contact" class="hidden sm:inline-flex items-center justify-center px-gutter-lg py-gutter-sm border border-primary text-on-surface rounded-xs uppercase transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">LET&#39;S TALK</span>
+        </a>
+
+        <button id="mobile-menu-open" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface transition-colors duration-state-change hover:bg-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Full-Screen Navigation -->
+  <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden class="fixed inset-0 z-50 bg-surface text-on-surface flex flex-col justify-between px-page-margin-mobile py-gutter-lg">
+    <div class="flex items-center justify-between h-14">
+      <a href="../norel-landing/NorelLanding.html#hero" class="mobile-nav-link font-headline text-headline-sm uppercase tracking-widest text-on-surface">
+        <span data-design-text-token="headline-sm">NOREL</span>
+      </a>
+      <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-11 h-11 rounded-xs border border-outline-variant text-on-surface hover:bg-surface-container">
+        <span class="material-symbols-outlined" aria-hidden="true">close</span>
+      </button>
+    </div>
+
+    <nav aria-label="Mobile links" class="flex flex-col gap-gutter-lg my-auto">
+      <a href="../work/Work.html" class="mobile-nav-link font-headline text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-gutter-md">Work</a>
+      <a href="../services-overview/ServicesOverview.html" class="mobile-nav-link font-headline text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-gutter-md">Services</a>
+      <a href="../approach-overview/ApproachOverview.html" class="mobile-nav-link font-headline text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-gutter-md">Approach</a>
+      <a href="../norel-landing/NorelLanding.html#studio" class="mobile-nav-link font-headline text-headline-lg-mobile text-on-surface border-b border-outline-variant pb-gutter-md">Studio</a>
+    </nav>
+
+    <div class="pt-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-md">
+      <a href="#contact" class="mobile-nav-link inline-flex items-center justify-center w-full bg-primary text-on-primary px-gutter-xl py-gutter-md rounded-xs uppercase">
+        <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">LET&#39;S TALK</span>
+      </a>
+      <p class="font-body text-body-md text-on-surface-variant">Thoughtful renovations. Better living.</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- Contextual Back Bar & Concept Switcher -->
+    <section class="bg-surface pt-gutter-xl pb-gutter-lg border-b border-outline-variant">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <a href="../work/Work.html" class="inline-flex items-center gap-gutter-sm text-on-surface-variant hover:text-on-surface transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">Back to Work &amp; Transformations</span>
+          </a>
+
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">
+            CONCEPT PORTFOLIO ARCHIVE
+          </span>
+        </div>
+
+        <!-- Project Concept Switcher Tabs -->
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+          <div role="tablist" aria-label="Concept projects" class="flex flex-wrap items-center gap-gutter-lg md:gap-gutter-xl">
+            <button type="button" role="tab" data-project="alder" aria-selected="true" class="project-switch-btn pb-gutter-xs border-b-2 border-primary text-on-surface uppercase transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">The Alder House</span>
+            </button>
+            <button type="button" role="tab" data-project="stillwater" aria-selected="false" class="project-switch-btn pb-gutter-xs border-b-2 border-transparent text-on-surface-variant uppercase transition-colors duration-state-change hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">The Stillwater Bath</span>
+            </button>
+            <button type="button" role="tab" data-project="oakline" aria-selected="false" class="project-switch-btn pb-gutter-xs border-b-2 border-transparent text-on-surface-variant uppercase transition-colors duration-state-change hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">The Oakline Residence</span>
+            </button>
+            <button type="button" role="tab" data-project="slow" aria-selected="false" class="project-switch-btn pb-gutter-xs border-b-2 border-transparent text-on-surface-variant uppercase transition-colors duration-state-change hover:text-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase">The Slow House</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Project Overview & Editorial Brief -->
+    <section class="bg-surface py-section-mobile md:py-gutter-2xl">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-start">
+          <!-- Title & Concept Narrative -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span id="proj-eyebrow" data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">
+              CONCEPT PROJECT · Kitchen Remodeling
+            </span>
+            <h1 id="proj-title" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              THE ALDER HOUSE
+            </h1>
+            <p id="proj-tagline" data-design-text-token="headline-md" class="font-headline text-headline-sm md:text-headline-md text-on-surface-variant">
+              Contemporary warmth.
+            </p>
+            <p id="proj-description" data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-on-surface-variant text-pretty max-w-prose pt-gutter-sm">
+              Designed around a sculptural travertine island with softly radiused corners, The Alder House transforms an enclosed kitchen into a sunlit gathering space. Warm cream cabinetry, concealed appliances, and recessed light oak niches balance daily practicality with quiet architectural calm.
+            </p>
+          </div>
+
+          <!-- Qualitative Architectural Summary -->
+          <div class="lg:col-span-4 lg:col-start-9 border-t border-outline-variant">
+            <div class="border-b border-outline-variant py-gutter-md flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Category</span>
+              <span id="proj-meta-category" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Kitchen Remodeling</span>
+            </div>
+            <div class="border-b border-outline-variant py-gutter-md flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Status</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Concept Study</span>
+            </div>
+            <div class="border-b border-outline-variant py-gutter-md flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Focus</span>
+              <span id="proj-meta-focus" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Flow, Stone &amp; Soft Light</span>
+            </div>
+            <div class="border-b border-outline-variant py-gutter-md flex items-center justify-between gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Palette</span>
+              <span id="proj-meta-palette" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Ivory, Travertine, Light Oak</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Image Gallery -->
+    <section aria-label="Project image gallery" class="bg-surface pb-section-mobile md:pb-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-lg">
+        <!-- Primary Featured Frame -->
+        <figure class="flex flex-col gap-gutter-sm">
+          <div class="overflow-hidden rounded-xs bg-surface-container">
+            <img id="gallery-main-img" src="https://lh3.googleusercontent.com/aida/ALJJyrDVFWgWaxhG_ZTE5BofRI3H60BSKjBygw4eW_Ox94sHBLctsjWgzD5RZZdfkvL3-EDYyfFPqQgyeLK-z-lfZuOayiO5B4tVik4mTsacsk-vOypN5pQv_G_NREhe4cMmtyxBGb2Re_VcWkmzsGgVKzvRfoYNU91MpvyYHjwKXWkfojy3oA30F5HSZblO3tt_krAg9lfi_a2Ud9gHBh9b-fBizI7JDmQr_Gse62bxl54-7CWidIF1Eg0yqfJ7rebV" alt="The Alder House primary kitchen view with travertine peninsula and warm cabinetry" class="w-full aspect-[4/3] md:aspect-[16/10] object-cover transition-transform duration-image-hover ease-image-hover">
+          </div>
+          <figcaption id="gallery-main-caption" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            01 / 04 — Honed travertine peninsula paired with cream bouclé counter seating and matte warm-white cabinetry.
+          </figcaption>
+        </figure>
+
+        <!-- Selectable Thumbnail Strip -->
+        <div id="gallery-thumbs" class="grid grid-cols-2 md:grid-cols-4 gap-gutter-md md:gap-gutter-lg pt-gutter-sm">
+          <!-- Populated & updated cleanly via JS; initial markup matches Alder House -->
+          <button type="button" data-index="0" aria-label="View gallery image 1" aria-pressed="true" class="gallery-thumb-btn group text-left flex flex-col gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <div class="overflow-hidden rounded-xs border-2 border-primary bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDVFWgWaxhG_ZTE5BofRI3H60BSKjBygw4eW_Ox94sHBLctsjWgzD5RZZdfkvL3-EDYyfFPqQgyeLK-z-lfZuOayiO5B4tVik4mTsacsk-vOypN5pQv_G_NREhe4cMmtyxBGb2Re_VcWkmzsGgVKzvRfoYNU91MpvyYHjwKXWkfojy3oA30F5HSZblO3tt_krAg9lfi_a2Ud9gHBh9b-fBizI7JDmQr_Gse62bxl54-7CWidIF1Eg0yqfJ7rebV" alt="Island and seating detail" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover group-hover:scale-[1.03]">
+            </div>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface">01 — Peninsula View</span>
+          </button>
+
+          <button type="button" data-index="1" aria-label="View gallery image 2" aria-pressed="false" class="gallery-thumb-btn group text-left flex flex-col gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <div class="overflow-hidden rounded-xs border-2 border-transparent bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA4q_j8w7dGQq2Ja9Nn5bASjC7vSzQ89P3CUbl5M7b9mYO2bHWOeu9vMJ5vjBxq4tqo0GS3i5yoh9B8Pi9W0kvEWjwEs283kisX6bGy9OosU53J9YPmeNmS2Bvrdwbl_wVPkAWiBDrfco7QWp4G7tKto2AyqCFR-jCK4fCcS4rXc5tS7l6oSe2i37a90ZEIKxGnkak5gTK3H0UyElcFvukDvNyYiXT9PniqkXJiU3smohPbikYONCel0GeyvFTlp3I" alt="Monolithic limestone island" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover group-hover:scale-[1.03]">
+            </div>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">02 — Limestone Island</span>
+          </button>
+
+          <button type="button" data-index="2" aria-label="View gallery image 3" aria-pressed="false" class="gallery-thumb-btn group text-left flex flex-col gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <div class="overflow-hidden rounded-xs border-2 border-transparent bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCYBFEazWHcwsdSYLqfSUkExImTj4Bla3wptRUd-djVxF3IFU6Cg-HuYRVC_tT8Dspp-ft5Tyf_JejEmmMlJg9QkcRuzT6Y9jLVjBdzlD3k1oGJ4WYB2YdIZLX5N7VUwg2gV60mv8awxQeS96xBza4P3foyMmuBK0MUdFy7W7N-MbZu0d0j_Yb4Cvht3Lmw4W7U4svwNhHb1vbpSpE-xtFZSvd3jHu0s3OUFJ5njZejivgbOvRfWryoLw" alt="Cabinetry and plaster hood" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover group-hover:scale-[1.03]">
+            </div>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">03 — Cabinetry &amp; Hood</span>
+          </button>
+
+          <button type="button" data-index="3" aria-label="View gallery image 4" aria-pressed="false" class="gallery-thumb-btn group text-left flex flex-col gap-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <div class="overflow-hidden rounded-xs border-2 border-transparent bg-surface-container">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcpB8N6pvoVVNYvQTgPEj5k151FW-mSp05bL8pfrDWDeiwYhXVrMSDcDk9m1W-_Qjav-okKwSBX0PC9eJRcG42grA0LKyRWepBnz3Kuble6nAepopkYAiW_NH3jAqAu4TdCnoajwdBWcMvtEGZFZ4hL-XOq19AsHIsNIZ8jqteqXrBR8A7RRvp45EBjmkuc1OtB5Y29Zia0Ng0vrkgi1HwKoCqZgciNner_Ec8a86f7OQV_7lFUSwrcLIJBTkyRAw" alt="Material study and swatches" class="w-full aspect-[4/3] object-cover transition-transform duration-image-hover group-hover:scale-[1.03]">
+            </div>
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">04 — Material Study</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Materials Breakdown -->
+    <section id="materials" class="bg-surface-container py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-gutter-2xl items-start">
+          <!-- Left: Editorial Intro & Material Board Photo -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">
+                MATERIALS BREAKDOWN
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance">
+                Considered materials, chosen to live together.
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty max-w-prose">
+                Every surface is selected for how it ages, catches natural daylight, and feels under hand—keeping wood complementary and stone softly honed.
+              </p>
+            </div>
+
+            <div class="overflow-hidden rounded-xs bg-surface-muted">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAcpB8N6pvoVVNYvQTgPEj5k151FW-mSp05bL8pfrDWDeiwYhXVrMSDcDk9m1W-_Qjav-okKwSBX0PC9eJRcG42grA0LKyRWepBnz3Kuble6nAepopkYAiW_NH3jAqAu4TdCnoajwdBWcMvtEGZFZ4hL-XOq19AsHIsNIZ8jqteqXrBR8A7RRvp45EBjmkuc1OtB5Y29Zia0Ng0vrkgi1HwKoCqZgciNner_Ec8a86f7OQV_7lFUSwrcLIJBTkyRAw" alt="Curated material palette of limestone, travertine, light oak, textured plaster, and bouclé" class="w-full aspect-[3/4] object-cover">
+            </div>
+          </div>
+
+          <!-- Right: Structured Materials Specification List -->
+          <div id="materials-list" class="lg:col-span-7 border-t border-outline-variant">
+            <!-- Row 1 -->
+            <div class="border-b border-outline-variant py-gutter-lg grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center">
+              <div class="sm:col-span-2 flex items-center">
+                <div class="w-14 h-14 rounded-xs bg-warm-white border border-outline" aria-hidden="true"></div>
+              </div>
+              <div class="sm:col-span-5 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Stone &amp; Surfaces</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Honed Roman Travertine</h3>
+              </div>
+              <div class="sm:col-span-5">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Waterfall island slab with radiused bullnose edges and continuous vein-matched backsplash.
+                </p>
+              </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="border-b border-outline-variant py-gutter-lg grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center">
+              <div class="sm:col-span-2 flex items-center">
+                <div class="w-14 h-14 rounded-xs bg-ivory border border-outline" aria-hidden="true"></div>
+              </div>
+              <div class="sm:col-span-5 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Walls &amp; Hood</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Mineral Lime Plaster</h3>
+              </div>
+              <div class="sm:col-span-5">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Matte, hand-troweled finish across the integrated range hood and perimeter walls for soft light diffusion.
+                </p>
+              </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="border-b border-outline-variant py-gutter-lg grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center">
+              <div class="sm:col-span-2 flex items-center">
+                <div class="w-14 h-14 rounded-xs bg-natural-stone border border-outline" aria-hidden="true"></div>
+              </div>
+              <div class="sm:col-span-5 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Millwork Accent</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Quarter-Sawn Light Oak</h3>
+              </div>
+              <div class="sm:col-span-5">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Used selectively for recessed open shelving niches and counter stool frames, keeping the palette light.
+                </p>
+              </div>
+            </div>
+
+            <!-- Row 4 -->
+            <div class="border-b border-outline-variant py-gutter-lg grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center">
+              <div class="sm:col-span-2 flex items-center">
+                <div class="w-14 h-14 rounded-xs bg-soft-greige border border-outline" aria-hidden="true"></div>
+              </div>
+              <div class="sm:col-span-5 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Upholstery &amp; Textiles</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Ivory Bouclé &amp; Linen</h3>
+              </div>
+              <div class="sm:col-span-5">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Tactile curved seating and natural-weave drapery that soften architectural lines and absorb sound.
+                </p>
+              </div>
+            </div>
+
+            <!-- Row 5 -->
+            <div class="border-b border-outline-variant py-gutter-lg grid grid-cols-1 sm:grid-cols-12 gap-gutter-md items-center">
+              <div class="sm:col-span-2 flex items-center">
+                <div class="w-14 h-14 rounded-xs bg-muted-taupe border border-outline" aria-hidden="true"></div>
+              </div>
+              <div class="sm:col-span-5 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Hardware &amp; Lighting</span>
+                <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Brushed Champagne Metal</h3>
+              </div>
+              <div class="sm:col-span-5">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                  Low-sheen pulls, articulated faucet fixtures, and opal-glass pendant lighting with warm ambient illumination.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Call to Action (matches NOREL Landing) -->
+    <section id="contact" class="bg-charcoal text-ivory py-section-mobile md:py-section">
+      <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col md:flex-row items-start md:items-end justify-between gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-md">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-ivory/80">START A CONVERSATION</span>
+          <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-ivory text-balance">
+            Your home has more to become.
+          </h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-md md:text-body-lg text-ivory/85 text-pretty max-w-lg">
+            Every great transformation begins with an idea. Let&#39;s imagine what&#39;s possible.
+          </p>
+        </div>
+
+        <!-- COMPONENT: button-with-icon -->
+        <a href="mailto:studio@replace-with-your-email.example?subject=Renovation%20Inquiry%20%E2%80%94%20NOREL" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm bg-ivory text-charcoal px-gutter-xl py-gutter-md rounded-xs uppercase transition-colors duration-state-change ease-state-change hover:bg-warm-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory shrink-0">
+          <span data-design-text-token="label-lg" class="font-body text-label-lg uppercase">LET&#39;S TALK</span>
+          <span class="material-symbols-outlined text-charcoal" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (matches NOREL Landing shell verbatim) -->
+  <footer class="bg-surface text-on-surface border-t border-outline-variant py-gutter-2xl">
+    <div class="max-w-[1360px] mx-auto px-page-margin-mobile md:px-page-margin flex flex-col gap-gutter-2xl">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+        <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm uppercase tracking-widest text-on-surface">NOREL</span>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Thoughtful renovations. Better living.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Navigation</span>
+          <nav aria-label="Footer navigation" class="flex flex-col gap-gutter-xs">
+            <a href="../norel-landing/NorelLanding.html#hero" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Home</a>
+            <a href="../work/Work.html" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Work</a>
+            <a href="../services-overview/ServicesOverview.html" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Services</a>
+            <a href="../approach-overview/ApproachOverview.html" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Approach</a>
+            <a href="../norel-landing/NorelLanding.html#studio" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change">Studio</a>
+          </nav>
+        </div>
+
+        <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Contact</span>
+          <a href="mailto:studio@replace-with-your-email.example" class="font-body text-body-md text-on-surface hover:text-on-surface-variant transition-colors duration-state-change break-all">
+            studio@replace-with-your-email.example
+          </a>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="#contact" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Instagram</a>
+            <a href="#contact" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">Pinterest</a>
+            <a href="#contact" class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-outline-variant pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+          © 2026 NOREL. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script data-stitch-original-script="0d6d095ec49dd435===../../images/norel_project_alder.jpg|||47044f56e5110a25===../../images/norel_ba_after.jpg|||af7bbb663e4ea618===../../images/norel_hero.jpg|||29c79ae87f765baf===../../images/norel_materials_board.jpg|||090ea7e2548acab1===../../images/norel_project_stillwater.jpg|||29c79ae87f765baf===../../images/norel_materials_board.jpg|||2df547cb79f6a260===../../images/norel_philosophy.jpg|||254d3d83302ef74c===../../images/norel_project_slow.jpg|||d2c670cd39082795===../../images/norel_project_oakline.jpg|||af7bbb663e4ea618===../../images/norel_hero.jpg|||0d6d095ec49dd435===../../images/norel_project_alder.jpg|||29c79ae87f765baf===../../images/norel_materials_board.jpg|||254d3d83302ef74c===../../images/norel_project_slow.jpg|||2df547cb79f6a260===../../images/norel_philosophy.jpg|||d2c670cd39082795===../../images/norel_project_oakline.jpg|||29c79ae87f765baf===../../images/norel_materials_board.jpg">
+    (function () {
+      // Mobile Navigation Drawer
+      var openBtn = document.getElementById('mobile-menu-open');
+      var closeBtn = document.getElementById('mobile-menu-close');
+      var mobileMenu = document.getElementById('mobile-menu');
+      var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function openMenu() {
+        if (!mobileMenu) return;
+        mobileMenu.hidden = false;
+        if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
+        document.body.style.overflow = 'hidden';
+        if (closeBtn) closeBtn.focus();
+      }
+      function closeMenu() {
+        if (!mobileMenu) return;
+        mobileMenu.hidden = true;
+        if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+        document.body.style.overflow = '';
+      }
+      if (openBtn) openBtn.addEventListener('click', openMenu);
+      if (closeBtn) closeBtn.addEventListener('click', closeMenu);
+      mobileLinks.forEach(function (link) { link.addEventListener('click', closeMenu); });
+
+      // Concept Projects Data
+      var projects = {
+        alder: {
+          eyebrow: 'CONCEPT PROJECT · Kitchen Remodeling',
+          title: 'THE ALDER HOUSE',
+          tagline: 'Contemporary warmth.',
+          description: 'Designed around a sculptural travertine island with softly radiused corners, The Alder House transforms an enclosed kitchen into a sunlit gathering space. Warm cream cabinetry, concealed appliances, and recessed light oak niches balance daily practicality with quiet architectural calm.',
+          category: 'Kitchen Remodeling',
+          focus: 'Flow, Stone & Soft Light',
+          palette: 'Ivory, Travertine, Light Oak',
+          gallery: [
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDVFWgWaxhG_ZTE5BofRI3H60BSKjBygw4eW_Ox94sHBLctsjWgzD5RZZdfkvL3-EDYyfFPqQgyeLK-z-lfZuOayiO5B4tVik4mTsacsk-vOypN5pQv_G_NREhe4cMmtyxBGb2Re_VcWkmzsGgVKzvRfoYNU91MpvyYHjwKXWkfojy3oA30F5HSZblO3tt_krAg9lfi_a2Ud9gHBh9b-fBizI7JDmQr_Gse62bxl54-7CWidIF1Eg0yqfJ7rebV', label: '01 — Island View', caption: '01 / 04 — Curved honed travertine island paired with cream bouclé counter seating and brushed champagne pendant lighting.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCYBFEazWHcwsdSYLqfSUkExImTj4Bla3wptRUd-djVxF3IFU6Cg-HuYRVC_tT8Dspp-ft5Tyf_JejEmmMlJg9QkcRuzT6Y9jLVjBdzlD3k1oGJ4WYB2YdIZLX5N7VUwg2gV60mv8awxQeS96xBza4P3foyMmuBK0MUdFy7W7N-MbZu0d0j_Yb4Cvht3Lmw4W7U4svwNhHb1vbpSpE-xtFZSvd3jHu0s3OUFJ5njZejivgbOvRfWryoLw', label: '02 — Cabinetry & Hood', caption: '02 / 04 — Flush matte cream cabinetry, integrated plaster range hood, and subtle under-cabinet illumination.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCQj39LNkfB-FlDlhvUkpXq_7HIr5N-QYIrdxVqB24DzmhsHloUCBLcoUkvAK5KRMSWyKGxe9_GHZvjR7qmoALCUciKupZWuaezkpRtf_J9x0zQXi8B01Ww0Cs8w2fVr2MRephdghUIwKQdwp08vxmF--xSQpGIXL4z1M2kssXcY3uQ_71YpHVAMC1OkP3ddu0bWFH6W81YyLMKj_SZuXbXauWEKdXvurCs9aKSdQ3wB8R1XPQ', label: '03 — Living Connection', caption: '03 / 04 — Sightlines opening seamlessly from the kitchen island into the adjacent living room.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAcpB8N6pvoVVNYvQTgPEj5k151FW-mSp05bL8pfrDWDeiwYhXVrMSDcDk9m1W-_Qjav-okKwSBX0PC9eJRcG42grA0LKyRWepBnz3Kuble6nAepopkYAiW_NH3jAqAu4TdCnoajwdBWcMvtEGZFZ4hL-XOq19AsHIsNIZ8jqteqXrBR8A7RRvp45EBjmkuc1OtB5Y29Zia0Ng0vrkgi1HwKoCqZgciNner_Ec8a86f7OQV_7lFUSwrcLIJBTkyRAw', label: '04 — Material Study', caption: '04 / 04 — Travertine, quarter-sawn oak, lime plaster, and bouclé swatches prepared during planning.' }
+          ]
+        },
+        stillwater: {
+          eyebrow: 'CONCEPT PROJECT · Bathroom Renovation',
+          title: 'THE STILLWATER BATH',
+          tagline: 'A quieter kind of luxury.',
+          description: 'A calm, spa-like bathroom renovation anchored by honed limestone surfaces, a freestanding soaking tub, and a fluted light oak vanity. Indirect backlighting behind the rounded mirror and shower niche replaces harsh overhead glare with soft evening warmth.',
+          category: 'Bathroom Renovation',
+          focus: 'Calm, Stone & Indirect Light',
+          palette: 'Limestone, Warm White, Fluted Oak',
+          gallery: [
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBqIH4mQCtj-G6rRY6bpVOp-MoCcQF15CIMayYpSWb1NNNNEXR4gh44fCv1Unt4WdptUYHhJsN8FUGNHu4jDVCWJZ0TU-aQXAxzFkUhfHneI_3g6lrPM3-yffgnl01-qu6L8k2QCy76RgI5fI2qfKKbBhLAJ5UtUqJR10lZYD3pECkHWTA6iLVagBu_wyhlPKUtNKacHqx1ktczsuydSdB7fuzKI9X9qfjmoTERqO2vhJqIoQewfbDD7VbcO3mneoN73QY', label: '01 — Bath Overview', caption: '01 / 04 — Freestanding soaking tub, frameless glass wet zone, and floating fluted vanity.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAcpB8N6pvoVVNYvQTgPEj5k151FW-mSp05bL8pfrDWDeiwYhXVrMSDcDk9m1W-_Qjav-okKwSBX0PC9eJRcG42grA0LKyRWepBnz3Kuble6nAepopkYAiW_NH3jAqAu4TdCnoajwdBWcMvtEGZFZ4hL-XOq19AsHIsNIZ8jqteqXrBR8A7RRvp45EBjmkuc1OtB5Y29Zia0Ng0vrkgi1HwKoCqZgciNner_Ec8a86f7OQV_7lFUSwrcLIJBTkyRAw', label: '02 — Surface Palette', caption: '02 / 04 — Honed limestone slabs, mineral plaster, and brushed champagne fixture finishes.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDg3yPt0Ebj_x7rjQRGg1bmLygtRk8t94BD46W1-hJVsb9GpVjf37TozDVYinkkYMgmLx5c-Bn15Jv4mGfhApXQrJpzoCsv9h6obtnnTgXKHc1lw05sUFg84O_ADXAkWyrVOsqxLv7oflTlugEqJFvvpZ9cXflgVRu2xS2kGV757Iygtc0GgyTiodL_XxWxQ_usWuLbIUoEMhdbtiLgdcJzmVS70xPDyr7AAwU0Ag7koT4nT5tL1YQ8ZwE2', label: '03 — Dressing Corner', caption: '03 / 04 — Soft linen drapery and tactile bouclé seating transitioning toward the primary suite.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBaQlrgdPgyFsRGLIwWogjAou2CkwpSx8aq8hcRZBbrS9uPHiUE8mLd3l1KTz5srgfzuQVltF0W4u3YCbfPYSmQSBzNw77hHTrlKt6Prc9JA8S5U4lehY97T6KXx8MbKVqowaTnoTJDhMW2A8HNgR56_Jww-gRDLIcpBna5wzzuhj7jDPXHIBeq7TdTCqasB7BC4tcZzn-usG47tpchAYhUOXYL8Q0yyHzGEF8x5E_3yMiWyjm8yKTtYjognp8', label: '04 — Suite Harmony', caption: '04 / 04 — Consistent neutral tones carried across adjoining private rooms.' }
+          ]
+        },
+        oakline: {
+          eyebrow: 'CONCEPT PROJECT · Whole-Home Transformation',
+          title: 'THE OAKLINE RESIDENCE',
+          tagline: 'Natural harmony.',
+          description: 'A complete main-level reimagining that unifies living, dining, and kitchen zones under a single calm material language. Recessed ceiling cove lighting, wide-plank light oak floors, and sculptural bouclé seating create effortless flow for everyday family life.',
+          category: 'Whole-Home Transformation',
+          focus: 'Spatial Flow & Continuity',
+          palette: 'Ivory, Soft Greige, Light Oak',
+          gallery: [
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCIuda76HYkmOaX1JObxuCvI-mSWhyG-yxrsk7o_qr8ZL9wEefWDZUJilVeqHEEUFMqeMPoy2tijteA8JjA91mAjxQ92scvO2MwKJ_jgDZGVASC3_-pUQhbVJRzGum8lrKExxxR7SEirnauwNf9hNbGI_-dXumAo399XrjERQ9BKLHz8LiV78GqZtzrtZdKzM3PHfFm8-l7raCor_P9oia9QMDv9xltUT3pE2BSsmiszOjnPjxklgfmZxQU21Pr4mM', label: '01 — Open Living & Dining', caption: '01 / 04 — Continuous sightlines linking the curved sectional, dining table, and kitchen island.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCQj39LNkfB-FlDlhvUkpXq_7HIr5N-QYIrdxVqB24DzmhsHloUCBLcoUkvAK5KRMSWyKGxe9_GHZvjR7qmoALCUciKupZWuaezkpRtf_J9x0zQXi8B01Ww0Cs8w2fVr2MRephdghUIwKQdwp08vxmF--xSQpGIXL4z1M2kssXcY3uQ_71YpHVAMC1OkP3ddu0bWFH6W81YyLMKj_SZuXbXauWEKdXvurCs9aKSdQ3wB8R1XPQ', label: '02 — Lounge Perspective', caption: '02 / 04 — Natural daylight filtered through sheer linen drapery onto travertine and bouclé.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDVFWgWaxhG_ZTE5BofRI3H60BSKjBygw4eW_Ox94sHBLctsjWgzD5RZZdfkvL3-EDYyfFPqQgyeLK-z-lfZuOayiO5B4tVik4mTsacsk-vOypN5pQv_G_NREhe4cMmtyxBGb2Re_VcWkmzsGgVKzvRfoYNU91MpvyYHjwKXWkfojy3oA30F5HSZblO3tt_krAg9lfi_a2Ud9gHBh9b-fBizI7JDmQr_Gse62bxl54-7CWidIF1Eg0yqfJ7rebV', label: '03 — Kitchen Zone', caption: '03 / 04 — Custom island and warm oak shelving anchored within the open plan.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAcpB8N6pvoVVNYvQTgPEj5k151FW-mSp05bL8pfrDWDeiwYhXVrMSDcDk9m1W-_Qjav-okKwSBX0PC9eJRcG42grA0LKyRWepBnz3Kuble6nAepopkYAiW_NH3jAqAu4TdCnoajwdBWcMvtEGZFZ4hL-XOq19AsHIsNIZ8jqteqXrBR8A7RRvp45EBjmkuc1OtB5Y29Zia0Ng0vrkgi1HwKoCqZgciNner_Ec8a86f7OQV_7lFUSwrcLIJBTkyRAw', label: '04 — Floor Plan & Swatches', caption: '04 / 04 — Architectural layout drawings paired with stone, wood, and textile samples.' }
+          ]
+        },
+        slow: {
+          eyebrow: 'CONCEPT PROJECT · Interior Renovation',
+          title: 'THE SLOW HOUSE',
+          tagline: 'Timeless simplicity.',
+          description: 'Focused on quiet comfort and tactile restraint, The Slow House pairs hand-troweled plaster walls with a curved ivory bouclé sofa, travertine plinth table, and warm ceramic accents—creating a sanctuary shaped around rest and conversation.',
+          category: 'Interior Renovation',
+          focus: 'Tactile Comfort & Daylight',
+          palette: 'Ivory, Textured Plaster, Stone',
+          gallery: [
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrBaQlrgdPgyFsRGLIwWogjAou2CkwpSx8aq8hcRZBbrS9uPHiUE8mLd3l1KTz5srgfzuQVltF0W4u3YCbfPYSmQSBzNw77hHTrlKt6Prc9JA8S5U4lehY97T6KXx8MbKVqowaTnoTJDhMW2A8HNgR56_Jww-gRDLIcpBna5wzzuhj7jDPXHIBeq7TdTCqasB7BC4tcZzn-usG47tpchAYhUOXYL8Q0yyHzGEF8x5E_3yMiWyjm8yKTtYjognp8', label: '01 — Living Room', caption: '01 / 04 — Curved ivory sofa, Belgian linen cushions, and honed travertine coffee table.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDg3yPt0Ebj_x7rjQRGg1bmLygtRk8t94BD46W1-hJVsb9GpVjf37TozDVYinkkYMgmLx5c-Bn15Jv4mGfhApXQrJpzoCsv9h6obtnnTgXKHc1lw05sUFg84O_ADXAkWyrVOsqxLv7oflTlugEqJFvvpZ9cXflgVRu2xS2kGV757Iygtc0GgyTiodL_XxWxQ_usWuLbIUoEMhdbtiLgdcJzmVS70xPDyr7AAwU0Ag7koT4nT5tL1YQ8ZwE2', label: '02 — Reading Corner', caption: '02 / 04 — Sculptural bouclé armchair beside a travertine side table and warm brass floor lamp.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCIuda76HYkmOaX1JObxuCvI-mSWhyG-yxrsk7o_qr8ZL9wEefWDZUJilVeqHEEUFMqeMPoy2tijteA8JjA91mAjxQ92scvO2MwKJ_jgDZGVASC3_-pUQhbVJRzGum8lrKExxxR7SEirnauwNf9hNbGI_-dXumAo399XrjERQ9BKLHz8LiV78GqZtzrtZdKzM3PHfFm8-l7raCor_P9oia9QMDv9xltUT3pE2BSsmiszOjnPjxklgfmZxQU21Pr4mM', label: '03 — Adjacent Dining', caption: '03 / 04 — Softly illuminated dining and kitchen zone in matching warm neutrals.' },
+            { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAcpB8N6pvoVVNYvQTgPEj5k151FW-mSp05bL8pfrDWDeiwYhXVrMSDcDk9m1W-_Qjav-okKwSBX0PC9eJRcG42grA0LKyRWepBnz3Kuble6nAepopkYAiW_NH3jAqAu4TdCnoajwdBWcMvtEGZFZ4hL-XOq19AsHIsNIZ8jqteqXrBR8A7RRvp45EBjmkuc1OtB5Y29Zia0Ng0vrkgi1HwKoCqZgciNner_Ec8a86f7OQV_7lFUSwrcLIJBTkyRAw', label: '04 — Material Board', caption: '04 / 04 — Layered bouclé, wool, linen, and natural stone textures.' }
+          ]
+        }
+      };
+
+      var currentProject = projects.alder;
+      var mainImg = document.getElementById('gallery-main-img');
+      var mainCaption = document.getElementById('gallery-main-caption');
+      var thumbBtns = document.querySelectorAll('.gallery-thumb-btn');
+      var switchBtns = document.querySelectorAll('.project-switch-btn');
+
+      function setGalleryImage(index) {
+        var item = currentProject.gallery[index];
+        if (!item) return;
+        if (mainImg) {
+          mainImg.src = item.src;
+          mainImg.alt = currentProject.title + ' — ' + item.label;
+        }
+        if (mainCaption) mainCaption.textContent = item.caption;
+
+        thumbBtns.forEach(function (btn, i) {
+          var isSelected = i === index;
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          var frame = btn.querySelector('div');
+          var label = btn.querySelector('span');
+          if (frame) {
+            frame.classList.toggle('border-primary', isSelected);
+            frame.classList.toggle('border-transparent', !isSelected);
+          }
+          if (label) {
+            label.classList.toggle('text-on-surface', isSelected);
+            label.classList.toggle('text-on-surface-variant', !isSelected);
+          }
+        });
+      }
+
+      function selectProject(key) {
+        var data = projects[key];
+        if (!data) return;
+        currentProject = data;
+
+        document.getElementById('proj-eyebrow').textContent = data.eyebrow;
+        document.getElementById('proj-title').textContent = data.title;
+        document.getElementById('proj-tagline').textContent = data.tagline;
+        document.getElementById('proj-description').textContent = data.description;
+        document.getElementById('proj-meta-category').textContent = data.category;
+        document.getElementById('proj-meta-focus').textContent = data.focus;
+        document.getElementById('proj-meta-palette').textContent = data.palette;
+
+        thumbBtns.forEach(function (btn, i) {
+          var g = data.gallery[i];
+          if (!g) return;
+          var img = btn.querySelector('img');
+          var label = btn.querySelector('span');
+          if (img) {
+            img.src = g.src;
+            img.alt = g.label;
+          }
+          if (label) label.textContent = g.label;
+        });
+
+        setGalleryImage(0);
+      }
+
+      thumbBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var idx = parseInt(btn.getAttribute('data-index'), 10);
+          setGalleryImage(idx);
+        });
+      });
+
+      switchBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-project');
+          switchBtns.forEach(function (b) {
+            var active = b === btn;
+            b.setAttribute('aria-selected', active ? 'true' : 'false');
+            b.classList.toggle('border-primary', active);
+            b.classList.toggle('text-on-surface', active);
+            b.classList.toggle('border-transparent', !active);
+            b.classList.toggle('text-on-surface-variant', !active);
+          });
+          selectProject(key);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
+
